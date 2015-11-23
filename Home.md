@@ -1,3 +1,3 @@
 ### Modules
-* Base
-* Foundation
+* [[Base]]
+* [[Foundation]]
