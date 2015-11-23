@@ -1,7 +1,8 @@
 ### Features
 * Assertions
-* Detection (Operating system, architecture, compiler, ...)
-* Memory Management
-* Stack Walker
 * Atomic Types
+* Detection (Operating system, architecture, compiler, ...)
+* Endianness
+* Memory Management
 * Signal Handlers
+* Stack Walker
