@@ -1,3 +1,3 @@
-* [Bitwise Engine](Hime)
+* [Bitwise Engine](Home)
 * [[Base Library]]
     * [[Memory Management]]
