@@ -1,1 +1,1 @@
-All the wiki information is in an early stage.
+All the information contained is this wiki is provisional until Bitwise Engine reaches some stable state. Expect frequent changes.
