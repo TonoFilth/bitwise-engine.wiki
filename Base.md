@@ -1,5 +1,3 @@
-## Base Module
-
 ### Features
 * Assertions
 * Atomic Types
