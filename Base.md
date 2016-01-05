@@ -1,10 +1,13 @@
+## Base Module
+***
+
 ### Features
 * Assertions
 * Atomic Types
 * Detection (Operating system, architecture, compiler, ...)
 * Endianness
 * Logs
-* ~~Memory Management~~ ('Memory')
+* ~~Memory Management~~ (now in Memory module)
 * Signal Handlers
 * Stack Walker
-* ~~Threads~~ ('Concurrency')
+* ~~Threads~~ (now in Concurrency module)
