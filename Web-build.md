@@ -18,6 +18,7 @@
 5. Press 'Generate'
 6. Run cmd
 7. In 'build' directory run: mingw32-make
+8. Static libs can be found at: 'bwroot/lib/'
 
 If you ticked the **BW_BUILD_SAMPLES** CMake option, you can find the samples in 'bwroot/bin/config/'.
 
