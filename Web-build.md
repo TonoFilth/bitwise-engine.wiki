@@ -1,9 +1,13 @@
-**Pre-requisites**
-- [MinGW](http://www.mingw.org/)
+**Prerequisites**
 - [Emscripten](https://kripken.github.io/emscripten-site/)
 
-### Windows instructions
+***
 
+### Windows
+**Prerequisites**
+- [MinGW](http://www.mingw.org/)
 
-### Mac OSX & Linux instructions
+***
+### Mac OSX & Linux
+
 TODO
