@@ -1,12 +1,6 @@
-### How to build
+#### How to build
 
-**Pre-requisites**
-- CMake 2.8.3+
+[How to build from source](Build)
 
-**Web** (on Windows)
-- MinGW
-- Emscripten
-
-### Modules
+#### Modules
 * [[Base]]
-* [[Foundation]]
