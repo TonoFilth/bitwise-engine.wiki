@@ -1,1 +1,1 @@
-All the information contained is this wiki is provisional until Bitwise Engine reaches some stable state. Expect frequent changes.
+All the information contained in this wiki is provisional until Bitwise Engine reaches some stable state. Expect frequent changes.
