@@ -4,7 +4,7 @@
 * Detection (Operating system, architecture, compiler, ...)
 * Endianness
 * Logs
-* Memory Management
+* ~~Memory Management~~ ('Memory')
 * Signal Handlers
 * Stack Walker
-* Threads
+* ~~Threads~~ ('Concurrency')
