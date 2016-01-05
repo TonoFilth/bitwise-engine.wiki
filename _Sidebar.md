@@ -1,3 +1,3 @@
 * [Bitwise Engine](Home)
-* [Build](How to build)
+* [How to build](Build)
 * [[Base]]
